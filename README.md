@@ -20,7 +20,7 @@
 
 Site for a service that tops up BUFF (the Steam skins marketplace) balances. The backend was written as well but stays private; this repository has the frontend.
 
-Site language: Russian.
+Site language: English.
 
 ## Pages
 

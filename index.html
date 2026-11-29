@@ -86,14 +86,14 @@
             </a>
             <ul>
                 <li><a class="header_section_link" href="faq.html">FAQ</a></li>
-                <li><a class="header_section_link" href="#" onclick="openModal()">Контакты</a></li>
+                <li><a class="header_section_link" href="#" onclick="openModal()">Contacts</a></li>
                 <div id="myModal" class="modal">
 
-                    <!-- Содержимое модального окна -->
+                    <!-- Modal content -->
                     <div class="modal-content">
                       <span class="close" onclick="closeModal()">&times;</span>
-                      <h1 class="contact_title">Контакты</h2>
-                        <p class="question">По любым вопросам обращайтесь по  контактам укзанном ниже</p>
+                      <h1 class="contact_title">Contacts</h2>
+                        <p class="question">For any questions, contact us using the details below</p>
                       <div class="icons-container">
                       <div class="icons">
                         <img src="img/icons/telegram.svg" width="30" alt="">
@@ -119,18 +119,18 @@
                     </div>
                   
                   </div>
-                <li><a class="header_section_link" href="#">Отзывы</a></li>
+                <li><a class="header_section_link" href="#">Reviews</a></li>
             </ul>
             <button class="header_section_button">100$ FOR FREE</button>
         </section>
         <section class="header_section right_side">
             <a href="pages/payed/index.html">
-                <p class="right_side_title">Проверить статус заказа</p>
+                <p class="right_side_title">Check order status</p>
             </a>
             <a href="pages/index.html">
                 <button class="right_side_button">
                 <img class="right_side_button_image" src="./img/steam.png" alt="steam">
-                Пополнить BUFF
+                Top up BUFF
             </button>
             </a>
         </section>
@@ -140,16 +140,16 @@
         <div class="header_burger">
             <ion-icon class="header_burger_close" name="close-outline"></ion-icon>
             <ul class="header_burger_links">
-                <li><a class="header_burger_link" href="pages/index.html">Пополнить Buff</a></li>
+                <li><a class="header_burger_link" href="pages/index.html">Top up Buff</a></li>
                 <li><a class="header_burger_link" href="faq.html">FAQ</a></li>
-                <li><a class="header_burger_link" href="#"  onclick="openModals()">Контакты</a></li>
+                <li><a class="header_burger_link" href="#"  onclick="openModals()">Contacts</a></li>
                 <div id="myModals" class="modal">
 
-                    <!-- Содержимое модального окна -->
+                    <!-- Modal content -->
                     <div class="modal-content">
                       <span class="closes" onclick="closeModals()">&times;</span>
-                      <h2>Контакты</h2>
-                      <p class="question">По любым вопросам обращайтесь по  контактам укзанном ниже</p>      
+                      <h2>Contacts</h2>
+                      <p class="question">For any questions, contact us using the details below</p>      
                       <div class="icons-container">
                       <div class="icons">
                         <img src="img/icons/telegram.svg"  alt="">
@@ -175,25 +175,25 @@
                     </div>
                   
                   </div>
-                <li><a class="header_burger_link" href="#">Отзывы</a></li>
+                <li><a class="header_burger_link" href="#">Reviews</a></li>
                 <li><a class="header_burger_link" href="#">100$ FOR FREE</a></li>
-                <li><a class="header_burger_link" href="pages/payed/index.html">Проверить статус заказа</a></li>
+                <li><a class="header_burger_link" href="pages/payed/index.html">Check order status</a></li>
             </ul>
         </div>
     </header>
 
 
     <div class="setka">
-    <!--Маин 2 часть сайта-->
+    <!--Main: site section 2-->
     <div class="phto">
     <div class="main-container">
         <div class="main-box">
             <p class="left-main-title-users">
                 <img src="img/users.png" alt="users">
-                Проверено 100% пользователями
+                Trusted by 100% of users
             </p>
             <p class="left-main-title-h1 ">
-                Buffcity - пополните ваш баланс <span style="color: blue;" id="word">Steam</span> в пару кликов
+                Buffcity - top up your <span style="color: blue;" id="word">Steam</span> balance in a couple of clicks
             </p>
             <style>
                 #word {
@@ -214,7 +214,7 @@
             
                 #buff {
                     opacity: 0;
-                    color: rgb(0, 140, 255); /* изменение цвета на желтый */
+                    color: rgb(0, 140, 255); /* change the color to yellow */
                     animation: fade-in 0.5s forwards;
                 }
             
@@ -232,7 +232,7 @@
                     var word = document.getElementById('word');
                     var text = word.textContent;
             
-                    // Имитация стирания слова
+                    // Simulate erasing the word
                     word.innerHTML = '';
                     for (var i = 0; i < text.length; i++) {
                         var span = document.createElement('span');
@@ -241,28 +241,28 @@
                         word.appendChild(span);
                     }
             
-                    // Замена слова после окончания анимации
+                    // Swap the word once the animation ends
                     setTimeout(function() {
                         word.textContent = 'Buff';
-                        word.id = 'buff'; // Добавляем id для нового слова
+                        word.id = 'buff'; // Add an id for the new word
                     }, 500);
                 });
             </script>
             
             <p class="left-main-title-paragpaph">
-                BuffCity это быстрое и удобное пополнение <br> баланса вашего 
-                Steam аккаунта
+                BuffCity is a fast and easy way to top up <br> the balance of your 
+                Steam account
             </p>
             <section class="left-main-for-button">
                 <a href="pages/index.html">
                     <button class="left-main-button">
                         <img class="right_side_button_image" src="img/steam.png" width="30px" alt="steam">
-                        Пополнить BUFF
+                        Top up BUFF
                     </button>
                 </a>
 
                 <a class="left-main-more" href="#">
-                    Больше информации >
+                    Learn more >
                 </a>
             </section>
             <section class="left-main-for-button">
@@ -271,7 +271,7 @@
                         1.000
                     </p>
                     <P>
-                        Заказов за все время
+                        Orders to date
                     </P>
                 </div>
                 <div class="classclass" style="height: 2px; background-color: #00000026;"></div>
@@ -280,7 +280,7 @@
                         100.000
                     </p>
                     <P>
-                        Клиентов за все время
+                        Customers to date
                     </P>
                 </div>  
             </section>
@@ -290,22 +290,22 @@
             </div>
         
     </div>
-    <!--Конец-->
+    <!--End-->
     <div class="mones">
-        <img class="mones__img" src="img/Монетки.svg" alt="mones__img" style="width: 578.88px;">
+        <img class="mones__img" src="img/coins.svg" alt="mones__img" style="width: 578.88px;">
     </div>
 
-    <!--3 часть сайта-->
+    <!--Site section 3-->
     <div class="area-content-container ">
         <section class="inside-top">
             <div class="area-box-left">
                 <div class="area-flex-box ">
                     <div class="area-flex">
                         <p class="area-text-left">
-                            Это удобно
+                            It's convenient
                         </p>
                         <p class="area-paragraph-left ">
-                            Наш сервис это гармония удобства и практичности
+                            Our service is easy to use and practical
                         </p>
                     </div>
                     <div class="area-flex-box">
@@ -315,47 +315,47 @@
             </div>
             <div class="area-box-left-top">
                 <p class="area-box-left-top-text and-box">
-                    Сделайте правильный выбор, <br>
-                    выберите нас
+                    Make the right choice, <br>
+                    choose us
                 </p>
-                <img class="tike" src="img/Свечение.png" alt="">
+                <img class="tike" src="img/glow.png" alt="">
                 <p class="area-box-left-top-paragraph">
-                    Работаем с 20хх года
+                    In business since 20xx
                 </p>
             </div><br>
         </section>
         <section class="inside-top">
             <div class="area-box-right">
-                <img class="area-box-right_image" src="./img/бенто 2.svg"  alt="">
+                <img class="area-box-right_image" src="./img/bento-2-alt.svg"  alt="">
             </div>
             <div class="area-box-right-top">
                 <p class="area-box-right-top-paragraph">
-                    BuffCity - ваш лучший помощник в пополнении
+                    BuffCity - your best helper for top-ups
                 </p>
             </div>
         </section>
     </div>
-    <!--Конец-->
+    <!--End-->
 
 
-    <!--4 часть-->
+    <!--Section 4-->
     <div class="airo-container">
         <div class="airo-box">
             <section class="airo-inside-box">
                 <div class="airo-for-texts">
                     <p class="airo-comment-text">
-                        Не теряйте время
+                        Don't waste time
                     </p>
                     <p class="airo-text">
-                        Закажите прямо сейчас, пока <br> не поздно
+                        Order now, before <br> it's too late
                     </p>
                     <p class="airo-text-paragraph">
-                        Просто нажмите кнопку пополнить BUFF
+                        Just press the Top up BUFF button
                     </p>
                     <a href="pages/index.html">
                         <button class="left-airo-button">
                             <img class="right_side_button_image" src="img/steam.png" width="30px" alt="steam">
-                            Пополнить Steam
+                            Top up Steam
                         </button>
                     </a>
                 </div>
@@ -365,9 +365,9 @@
             </section>
         </div>
     </div>
-    <!--Конец-->
+    <!--End-->
 
-    <!--5 часть-->
+    <!--Section 5-->
     <div class="payment-container">
         <div class="payment-box">
             <div class="payment-left-box-1">
@@ -375,9 +375,9 @@
                     <p class="payment-h1-left">
                         Alipay
                     </p>
-                    <img class="alipay-logo" src="img/Лого алипея.png" alt="">
+                    <img class="alipay-logo" src="img/logo-alipay.png" alt="">
                     <a class="left-payment-more" href="#">
-                        Пополнить >
+                        Top up >
                     </a>
                 </div>
             </div><br>
@@ -386,13 +386,13 @@
                 <div class="inside-left-top">
                     <div class="inside-block">
                         <p class="payment-left-top-h1">
-                            Пополнение Wechat. <br> Прямо сейчас
+                            WeChat top-up. <br> Right now
                         </p>
                         <a class="left-payment-more" href="#">
-                            Пополнить >
+                            Top up >
                         </a>
                     </div>
-                    <img class="payment-logo" src="img/Витек.png" width="200" alt="">
+                    <img class="payment-logo" src="img/vitek.png" width="200" alt="">
                 </div>
             </div>
         </div>
@@ -404,11 +404,11 @@
                 Buff163
             </p> 
             <p class="payment-right-h1">
-                Пополните Buff163 <br>
-                прямо сейчас!
+                Top up Buff163 <br>
+                right now!
             </p>
             <a class="right-payment-more" href="#">
-                Пополнить >
+                Top up >
             </a>
             <img class="cos-top" src="https://dgvdyislmj77y.cloudfront.net/eyJidWNrZXQiOiJ0cmFkZWl0LXdpa2kiLCJrZXkiOiJpbWFnZXMvaXRlbXMvc3RpY2tlci18LWRyYWdvbi1sb3JlLXN1cmYtYXZhLShmb2lsKS53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoiMjgwIiwiaGVpZ2h0IjoiMjExIiwiZml0IjoiY292ZXIifSwid2VicCI6eyJlZmZvcnQiOjMsInF1YWxpdHkiOjgwfX19" alt="">
             <div class="right-back">
@@ -417,14 +417,14 @@
         </div>
     </div>
 
-     <!-- Мобильная адаптация -->
+     <!-- Mobile layout -->
      <div class="mobile-area-container">
         <div class="mobile-area-box">
             <p class="mobile-area-text">
-                Это удобно
+                It's convenient
             </p>
             <p class="mobile-area-paragraph">
-                Наш сервис это гармония удобства и практичности
+                Our service is easy to use and practical
             </p><br>
             <center><img src="img/2-s.svg" class="mobile-area-img" width="100%" alt=""></center>
         </div>
@@ -433,39 +433,39 @@
         </div>
         <div class="mobile-area-box-1">
             <p class="mobile-top-area-text">
-                Сделайте правильный выбор, <br>выберите нас
+                Make the right choice, <br>choose us
             </p>
             <p class="mobile-top-area-text-1">
-                Работаем с 20xx года
+                In business since 20xx
             </p>
         </div>
         <div class="mobile-area-box-1">
             <p class="mobile-top-area-text mobile-top-area-text-1 top">
-                BuffCity - ваш лучший помощник  в пополнении
+                BuffCity - your best helper for top-ups
             </p>
         </div>
         <div class="mobile-area-box">
             <p class="mobile-texts">
-                Не теряйте время!
+                Don't waste time!
             </p>
             <p class="mobile-top-area-text-3">
-                Закажите прямо сейчас, пока <br> не поздно
+                Order now, before <br> it's too late
             </p>
             <p class="mobile-tope-text">
-                Просто нажмите кнопку пополнить BUFF
+                Just press the Top up BUFF button
             </p>
             <center><button class="left-airo-button">
                 <img class="right_side_button_image" src="img/steam.png" width="30px" alt="steam">
-                Пополнить Steam
+                Top up Steam
             </button></center>
             <center><img class="mobile-area-image" src="img/coin.svg" width="80%" alt=""></center>
         </div>
         <div class="mobile-area-box-1">
             <p class="payment-text">
-                Пополнение Wechat. <br> Прямо сейчас
+                WeChat top-up. <br> Right now
             </p><br>
             <a class="mobile-left-payment-more" href="pages/steam.html">
-                Пополнить >
+                Top up >
             </a><br><br><br><br>
             <center><img src="img/mobile.svg" width="85%" alt=""></center>
         </div>
@@ -474,9 +474,9 @@
                 <p class="alipay-text">
                     Alipay
                 </p>
-                <img src="img/Лого алипея.svg" class="logo-top" alt="">
+                <img src="img/logo-alipay.svg" class="logo-top" alt="">
                 <a class="mobile-left-payment-mores" href="#">
-                    Пополнить >
+                    Top up >
                 </a>
             </div>
         </div>
@@ -485,10 +485,10 @@
                 Buff163
             </p>
             <p class="mobile-4-h1">
-                Пополните Buff163 <br> прямо сейчас!
+                Top up Buff163 <br> right now!
             </p><br>
             <a class="mobile-left-payment-4" href="#">
-                Пополнить >
+                Top up >
             </a>
             <img class="mobile-ellipse" src="img/mobile-Ellipse.svg" alt="">
         </div>
@@ -496,17 +496,17 @@
             <div class="grid-background">
                 <p class="grid-text-h fade-in-out">
                     <b>
-                        Делаем людей счастливыми, <br>
-                        а их Steam баланс полным
+                        We make people happy <br>
+                        and their Steam balance full
                     </b>
                 </p>
                 <p class="grid-text fade-in-out" style="font-size: 13px;">
-                    Берём одну из самых маленьких <br> коммисий
+                    Our fee is one of <br> the lowest around
                 </p>
                 <a href="#">
                     <center><button class="mobile-grid-button">
                         <img class="right_side_button_image" src="img/steam.png" width="30px" alt="steam">
-                        Пополнить buff
+                        Top up Buff
                     </button>
                 </a></center>
                 <div class="neon-container fade-in-out">
@@ -515,25 +515,25 @@
             </div>
           </div>
     </div>
-    <!-- Конец мобильной адаптации -->
+    <!-- End of mobile layout -->
 
 
-    <!--6 часть-->
+    <!--Section 6-->
     <div class="grid-container">
         <div class="grid-background">
             <p class="grid-text-h1 fade-in-out">
                 <b>
-                    Делаем людей счастливыми, <br>
-                    а их Steam баланс полным
+                    We make people happy <br>
+                    and their Steam balance full
                 </b>
             </p>
             <p class="grid-text-h1 fade-in-out" style="font-size: 15px;">
-                Берём одну из самых маленьких коммисий
+                Our fee is one of the lowest around
             </p>
             <a href="pages/index.html">
                 <center><button class="left-main-button top fade-in-out">
                     <img class="right_side_button_image" src="img/steam.png" width="30px" alt="steam">
-                    Пополнить buff
+                    Top up Buff
                 </button></center>
             </a>
             <div class="neon-container fade-in-out">
@@ -544,10 +544,10 @@
       </div>
       
     
-    <!--Конец-->
+    <!--End-->
 
     <script>
-        const text = "Steam в пару кликов";
+        const text = "Steam in a couple of clicks";
     
         let index = 0;
     
@@ -567,13 +567,13 @@
 
 
     
-    <!--Мобильная адаптация-->
+    <!--Mobile layout-->
 
 
 
 
 </div>
-    <!--Футер-->
+    <!--Footer-->
     <footer class="col"></footer>
     <footer class="footer-container">
         <img src="img/logo.svg" alt="">
